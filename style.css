@@ -183,12 +183,41 @@ a { color: inherit; }
   width: min(100%, 430px);
 }
 
-.profile-block img {
+.profile-rotator {
+  position: relative;
   width: 100%;
   aspect-ratio: 4 / 5;
-  object-fit: cover;
-  object-position: center;
+  overflow: hidden;
   border: 1px solid var(--ink);
+  background: #10141b;
+}
+
+.profile-slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transform: scale(1.01);
+  transition:
+    opacity .65s ease,
+    transform 1.8s ease;
+  will-change: opacity, transform;
+}
+
+.profile-slide.is-active {
+  opacity: 1;
+  transform: scale(1);
+  z-index: 1;
+}
+
+.formal-photo {
+  object-position: center;
+}
+
+.casual-photo {
+  object-position: 50% 44%;
 }
 
 .profile-block figcaption {
@@ -814,4 +843,173 @@ footer a:hover { color: var(--blue); }
 
   .case-cover { min-height: 360px; padding: 14px; }
   .gallery .image-stage { min-height: 240px; }
+}
+
+
+/* CERTIFICATES ------------------------------------------ */
+
+.certificate-grid {
+  margin-top: 58px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.certificate-card {
+  display: grid;
+  grid-template-columns: 1fr;
+  border: 1px solid var(--line);
+  background: rgba(20,25,34,.82);
+  overflow: hidden;
+}
+
+.certificate-preview {
+  min-height: 260px;
+  display: grid;
+  place-items: center;
+  padding: 18px;
+  border-bottom: 1px solid var(--line);
+  background: #10141b;
+}
+
+.certificate-preview img {
+  width: 100%;
+  height: 280px;
+  object-fit: contain;
+  transition: transform .25s ease;
+}
+
+.certificate-preview:hover img {
+  transform: scale(1.012);
+}
+
+.certificate-copy {
+  padding: 22px;
+}
+
+.certificate-copy > span {
+  color: var(--muted);
+  font: 400 9px/1.4 "IBM Plex Mono", monospace;
+  text-transform: uppercase;
+  letter-spacing: .07em;
+}
+
+.certificate-copy h3 {
+  margin-top: 9px;
+  font-size: 22px;
+  line-height: 1.2;
+}
+
+.certificate-copy p {
+  margin-top: 11px;
+  color: #b5beca;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.certificate-copy a {
+  display: inline-block;
+  margin-top: 17px;
+  padding-bottom: 3px;
+  border-bottom: 1px solid var(--blue);
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.certificate-copy a:hover {
+  color: var(--blue);
+}
+
+.certificate-note,
+.case-cert-note {
+  margin-top: 18px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.project-certificate-list {
+  margin-top: 34px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.project-certificate-list.single {
+  grid-template-columns: minmax(0, 680px);
+}
+
+.project-certificate {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  min-height: 150px;
+  border: 1px solid var(--line);
+  background: rgba(20,25,34,.78);
+  text-decoration: none;
+  overflow: hidden;
+}
+
+.project-certificate img {
+  width: 180px;
+  height: 150px;
+  padding: 8px;
+  object-fit: contain;
+  background: #10141b;
+  border-right: 1px solid var(--line);
+}
+
+.project-certificate > div {
+  padding: 18px;
+  align-self: center;
+}
+
+.project-certificate span,
+.project-certificate small {
+  display: block;
+  color: var(--muted);
+  font: 400 9px/1.45 "IBM Plex Mono", monospace;
+  text-transform: uppercase;
+}
+
+.project-certificate strong {
+  display: block;
+  margin: 8px 0 13px;
+  font-size: 16px;
+}
+
+.project-certificate:hover strong,
+.project-certificate:hover small {
+  color: var(--blue);
+}
+
+@media (max-width: 850px) {
+  .certificate-grid,
+  .project-certificate-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .project-certificate {
+    grid-template-columns: 1fr;
+  }
+
+  .project-certificate img {
+    width: 100%;
+    height: 220px;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .certificate-preview img {
+    height: 220px;
+  }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  .profile-slide {
+    transition: none;
+  }
 }

@@ -19,3 +19,20 @@ UPDATED FROM THE LATEST CV
 
 PROJECT IMAGES
 Click any gallery image on project pages to enlarge it.
+
+
+CERTIFICATES ADDED
+- PLC Trainer Kit — PBL completion certificate
+- PLC Trainer Kit — International PBL Expo 2025 participation certificate
+- Smart Prayer Room — PBL completion certificate
+- GESTURA — PBL completion certificate
+- GESTURA expo certificate is intentionally not included yet because the event is scheduled for late August 2026.
+
+
+V4 UPDATE
+- Latest English CV included.
+- Homepage profile now alternates automatically between two photos every 2 seconds.
+- Transition uses a soft cross-fade.
+- Education name synchronized to Batam State Polytechnic.
+- GPA remains 3.84/4.00, Semester 6.
+- GESTURA Expo remains marked as upcoming until the late-August 2026 event takes place.

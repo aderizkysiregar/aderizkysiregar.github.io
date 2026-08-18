@@ -68,3 +68,20 @@ if (galleryFigures.length) {
     if (event.key === "Escape") closeLightbox();
   });
 }
+
+
+// Dual profile-photo rotation: switch every 2 seconds with a soft cross-fade.
+const profileSlides = Array.from(document.querySelectorAll(".profile-slide"));
+
+if (profileSlides.length > 1) {
+  let activeProfileIndex = 0;
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  if (!reduceMotion) {
+    window.setInterval(() => {
+      profileSlides[activeProfileIndex].classList.remove("is-active");
+      activeProfileIndex = (activeProfileIndex + 1) % profileSlides.length;
+      profileSlides[activeProfileIndex].classList.add("is-active");
+    }, 2000);
+  }
+}
