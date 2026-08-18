@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Prayer Room Automation — Ade Rizky Siregar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="project-page">
+  <nav class="site-nav">
+      <a class="wordmark" href="index.html">ADE RIZKY SIREGAR</a>
+      <div class="nav-links">
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+    </nav>
+  <main>
+    <header class="case-hero">
+      <a class="case-back" href="index.html#projects">← Back to projects</a>
+      <div class="case-meta"><span>Project-Based Learning</span><span>Feb 2026 — Jul 2026</span></div>
+      <h1>IoT-Based Smart Prayer Room Automation System</h1>
+      <p class="case-summary">A Raspberry Pi 4B-based automation system that uses real-time occupancy detection to control lighting, ventilation, and camera movement while providing local monitoring.</p>
+    </header>
+
+    <figure class="case-cover"><img src="assets/prayer-main.jpeg" alt="Smart Prayer Room prototype"></figure>
+
+    <section class="case-section">
+      <div class="case-grid">
+        <div><p class="overline">OVERVIEW</p></div>
+        <div class="case-copy">
+          <h2>Computer vision used as a control input.</h2>
+          <p>The system combines a Raspberry Pi 4B, SMPS, relay module, webcam, and dual-servo pan-tilt mechanism. Occupancy detection becomes the trigger for automatic electrical control.</p>
+          <p>I contributed across the full development lifecycle, including electrical integration, control logic, hardware setup, computer-vision integration, and prototype testing.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="case-grid">
+        <div><p class="overline">MY CONTRIBUTION</p></div>
+        <div class="case-copy">
+          <ul class="case-list">
+            <li>Integrated the Raspberry Pi, SMPS, relay module, webcam, and dual-servo pan-tilt mechanism.</li>
+            <li>Worked on system wiring and electrical connections.</li>
+            <li>Implemented relay-based automatic control for lighting and ventilation.</li>
+            <li>Developed two-axis camera tracking and room-scanning logic.</li>
+            <li>Integrated YOLOv8 with the hardware-control pipeline and local web dashboard.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <p class="overline">SYSTEM &amp; PROTOTYPE</p>
+      <div class="gallery">
+        <figure class="wide">
+          <div class="image-stage"><img src="assets/iot-prayer-room-wiring.png" alt="Smart Prayer Room electrical design"></div>
+          <figcaption>Electrical design / controller, relay, SMPS, camera and actuator integration</figcaption>
+        </figure>
+        <figure>
+          <div class="image-stage"><img src="assets/iot-prayer-room-box-design.png" alt="Smart Prayer Room enclosure design"></div>
+          <figcaption>Mechanical / enclosure design</figcaption>
+        </figure>
+        <figure>
+          <div class="image-stage"><img src="assets/iot-prayer-room-documentation.png" alt="Smart Prayer Room interface documentation"></div>
+          <figcaption>System interface and development documentation</figcaption>
+        </figure>
+        <figure class="portrait">
+          <div class="image-stage"><img src="assets/poster-iot-prayer-room.png" alt="Smart Prayer Room project poster"></div>
+          <figcaption>Project poster / system overview</figcaption>
+        </figure>
+        <figure>
+          <div class="image-stage"><img src="assets/iot-prayer-room-photo-team.jpeg" alt="Smart Prayer Room project team"></div>
+          <figcaption>Project team / prototype presentation</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="next-project">
+      <a href="gestura.html"><div><small>Next project</small><strong>GESTURA</strong></div><span>→</span></a>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

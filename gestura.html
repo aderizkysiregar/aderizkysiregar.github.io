@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GESTURA — Ade Rizky Siregar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="project-page">
+  <nav class="site-nav">
+      <a class="wordmark" href="index.html">ADE RIZKY SIREGAR</a>
+      <div class="nav-links">
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+    </nav>
+  <main>
+    <header class="case-hero">
+      <a class="case-back" href="index.html#projects">← Back to projects</a>
+      <div class="case-meta"><span>Final Project &amp; Project-Based Learning</span><span>Aug 2025 — Present</span></div>
+      <h1>GESTURA</h1>
+      <p class="case-summary">A portable two-way sign-language communication device based on Raspberry Pi 4B, integrating computer vision, speech processing, audio output, and an interactive LCD for offline communication.</p>
+    </header>
+
+    <figure class="case-cover"><img src="assets/gestura-main.png" alt="GESTURA prototype"></figure>
+
+    <section class="case-section">
+      <div class="case-grid">
+        <div><p class="overline">OVERVIEW</p></div>
+        <div class="case-copy">
+          <h2>Two communication directions in one embedded device.</h2>
+          <p>The sign-language side uses webcam input, MediaPipe landmark extraction, and TensorFlow Lite gesture recognition to generate text and speech output.</p>
+          <p>The reverse side uses microphone input and offline speech recognition to display corresponding sign-language animations on the LCD.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="case-grid">
+        <div><p class="overline">MY CONTRIBUTION</p></div>
+        <div class="case-copy">
+          <ul class="case-list">
+            <li>Built the webcam-based gesture-recognition pipeline using MediaPipe and TensorFlow Lite.</li>
+            <li>Integrated gesture recognition with text and synthesized audio output.</li>
+            <li>Integrated the reverse speech-to-sign communication pipeline.</li>
+            <li>Integrated the embedded hardware architecture and peripherals.</li>
+            <li>Designed the enclosure and internal component arrangement in SOLIDWORKS.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <p class="overline">SYSTEM ARCHITECTURE &amp; PROTOTYPE</p>
+      <div class="gallery">
+        <figure class="wide">
+          <div class="image-stage"><img src="assets/gestura-wiring.png" alt="GESTURA embedded hardware wiring architecture"></div>
+          <figcaption>Embedded hardware architecture / Raspberry Pi, display, audio and I/O</figcaption>
+        </figure>
+        <figure>
+          <div class="image-stage"><img src="assets/gestura-box-design.png" alt="GESTURA enclosure design"></div>
+          <figcaption>Mechanical enclosure and internal design</figcaption>
+        </figure>
+        <figure class="portrait">
+          <div class="image-stage"><img src="assets/poster-gestura.png" alt="GESTURA project poster"></div>
+          <figcaption>Project poster / two-way system architecture</figcaption>
+        </figure>
+        <figure class="wide">
+          <div class="image-stage"><img src="assets/gestura-team.jpeg" alt="GESTURA project team"></div>
+          <figcaption>GESTURA project team</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="next-project">
+      <a href="index.html#projects"><div><small>Back to</small><strong>All projects</strong></div><span>→</span></a>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
